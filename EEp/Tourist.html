@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Tourist</title>
+	<style>
+		header{
+			display: flex;
+			/* gap: 5px; */
+			background: linear-gradient(to right, rgb(43, 175, 231),rgb(92, 150, 156),rgb(97, 115, 121));
+			padding: 20px;
+			
+		}
+		body{
+			background-color: #F7E7CE;
+		}
+		
+		header a{
+			position: relative;
+			left: 420px;
+			top: 50px;
+			text-decoration: none;
+			/* margin-right: 40px; */
+			
+
+		}
+		nav{
+			display: flex;
+			gap: 10px;
+			flex-wrap: wrap;
+		}
+		header img{
+			height: 150px;
+			border-radius: 400px;
+		}
+		input:nth-child(1){
+			width: 800px;
+			height: 50px;
+			border-radius: 30px;
+			padding: 10px;
+			text-align: center;
+			font-size: medium;
+			
+		}
+		input:nth-child(2){
+			width: 200px;
+			height: 25px;
+			border-radius: 10px;
+			padding: 10px;
+			position: relative;
+			left: 20px;
+			
+		}	
+		.b1{
+			width:20px;
+			height: 20px;
+			margin: 8px;
+			
+			
+			
+		}
+		.pk button{
+			position: relative;
+			size: 10px;
+			padding:1px 1px;
+			top: 10px;
+			left: 40px;
+			border-radius: 10px;
+
+		}
+		header div{
+			position: relative;
+			left: 100px;
+		}
+		section{
+			display: flex;
+			justify-content: space-evenly;
+			margin: 30px;
+		}
+		section div{
+			/* border: 2px solid black; */
+			box-shadow: 1px 1px 6px rgb(69, 147, 231);
+			border-radius: 30px;
+			/* padding: 2px; */
+			text-align: center;
+			background-color: lightblue;	
+		}
+		section a{
+			border: 10px seagreen black;
+			text-decoration: none;
+			color: black;
+			background-color: rgb(54, 124, 237);
+			font-size: 20px;
+			padding: 10px;
+			border-radius: 20px;
+			position:relative;
+			left: 80px;
+			bottom: 50px;
+		}
+		section p{
+			position: relative;
+			right: 100px;
+			
+			font-family: 'Courier New', Courier, monospace;
+		}
+		section a:hover{
+			/* transform: scale(1.1); */
+			border-radius: 10px;
+			background-color: lightpink;
+		}
+		.price{
+			position: relative;
+			right: 100px;
+			top: 20px;
+		}
+		.stat{
+			display: flex;
+			justify-content: space-evenly;
+			margin: 50px;
+			background-color: blanchedalmond;
+		}
+		.stat p{
+			position: relative;
+			bottom: 30px;
+			
+
+		}
+		pre{
+			box-shadow: 1px 1px 10px blue;
+			text-align: center;
+			line-height: 10px;
+			border-radius: 200px;
+			height: 100px;
+			width: 100px;
+			padding: 20px;
+			
+		}
+		div img{
+			border-radius: 30px;
+			border-bottom-right-radius: 0px;
+			border-bottom-left-radius: 0px;
+		}
+		
+		
+
+	</style>
+</head>
+<body>
+	<header>
+	<img src="https://static.vecteezy.com/system/resources/previews/009/296/184/non_2x/india-travel-logo-vector.jpg" width="150px" height="100px" alt="">
+	<div>
+	<h1>Explore India Travels</h1>
+	<p>Your Journey Bigns Here...</p>
+	</div>
+
+	<nav>
+	<a href=""> Home </a><br>
+	<a href="Destinations.html">Destination</a><br>
+	<a href="">Services  </a>
+	<a href=""> Gallery</a>
+	<a href="">Review </a>
+	<a href="">Contact</a>
+	</nav>
+	</header>
+	
+
+	
+	<!-- <h2>Search Tours</h2> -->
+	 <center>
+	<form class="pk">
+		<!-- <label>Destination</label> -->
+		<input type="Search" name="" placeholder="🔍Search Destinations">
+		<!-- <label>Travel Date:</label> -->
+		<input type="Date" name="">
+		<button type="Submit" ><img src="https://www.iconpacks.net/icons/2/free-search-icon-2903-thumb.png"  alt="" class="b1"></button>
+	</form>
+	</center>
+	<hr>
+	<h2>Top Destinations</h2>
+	<section>
+		<div>
+			<img src="https://www.oyorooms.com/travel-guide/wp-content/uploads/2021/07/Goa_Image1-1-1.jpg" width="300px" height="200px" alt="">
+			<h3>Goa</h3>
+			<figcaption>Beaches · Old churches · Sunset cruises</figcaption>
+			--------------------------------------------------------
+			<h3 class="price">₹8,999</h3>
+			<p>per person</p>
+			<a href="Booking.html">Book Now→</a>
+		</div>
+		<div>
+			<img src="https://cabbazar.com/blog/content/images/2025/09/Manali-Blog.jpg" width="300px" height="200px" alt="">
+			<h3>Manali</h3>
+			<figcaption>Snow valleys · River rafting · Cafés</figcaption>
+			--------------------------------------------------------
+			<h3 class="price">₹8,999</h3>
+			<p>per person</p>
+			<a href="Booking.html">Book Now→</a>
+		</div>
+		<div>
+			<img src="https://www.namasteindiatrip.com/blog/wp-content/uploads/2014/06/Wintry-White-Experience-in-Kashmir.jpg" width="300px" height="200px" alt="">
+			<h3>Kashmir</h3>
+			<figcaption>Shikara rides · Alpine meadows</figcaption>
+			--------------------------------------------------------
+			<h3 class="price">₹8,999</h3>
+			<p>per person</p>
+			<a href="Booking.html">Book Now→</a>
+		</div>
+	</section>
+	<!-- <h2>Top Destinations</h2>
+	<table border="1" height="300px" width="400px">
+		<thead>
+			<tr>
+				<th>Destination</th>
+				<th>Images</th>
+				<th>Duration</th>
+				<th>Price</th>
+				<th>Book</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Goa</td>
+				<td><img src="https://images.contentstack.io/v3/assets/blt06f605a34f1194ff/bltea57b2eea49b1ca0/686f68cb1e063116c08e1053/alexey-turenkov-bWJiSZjIgTM-unsplash-HEADERMOBILE.jpg?format=webp&auto=avif&quality=60&crop=1%3A1&width=100" width="100px" height="50px"></td>
+				<td>3 Days</td>
+				<td>8,999</td>
+				<td><a href="Booking.html">Book Now</a></td>
+			</tr>
+			<tr>
+				<td>Manali</td>
+				<td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Manali_City.jpg/1280px-Manali_City.jpg" width="100px" height="50px"></td>
+				<td>3 Days</td>
+				<td>8,999</td>
+				<td><a href="Booking.html">Book Now</a></td>
+				
+			</tr>
+			<tr>
+				<td>Kashmir</td>
+				<td><img src="https://www.anubhavvacations.in/blog/wp-content/uploads/2025/01/kashmir-featured.webp" width="100px" height="50px"></td>
+				<td>3 Days</td>
+				<td>8,999</td>
+				<td><a href="Booking.html">Book Now</a></td>
+			</tr>
+			<tr>
+				<td>Ooty</td>
+				<td><img src="https://www.clubmahindra.com/blog/media/section_images/ultimate-o-8ac88a2da056a3d.jpg" width="100px" height="50px"></td>
+				<td>3 Days</td>
+				<td>8,999</td>
+				<td><a href="Booking.html">Book Now</a></td>
+			</tr>
+		</tbody>
+	</table> -->
+	<hr>
+	
+	 <h4 style="color: darkorange; font-family: 'Courier New', Courier, monospace;">--Statistics--</h4>
+	<div class="stat">
+		<pre>
+		    <h1>100+</h1>
+		<p>Happy customers</p>
+		</pre>
+		<pre>
+		   <h1>250+</h1>
+		<p>Tour packages</p>
+		</pre>
+		<pre>
+		   <h1>50+</h1>
+		<p>Destinations</p>
+		</pre>
+		<pre>
+		     <h1>15+</h1>
+		<p>years Experience</p>
+		</pre>
+	</div>
+	<hr>
+	<!-- <h2>Services</h2> -->
+	<div class="service">
+		<p>Flight Booking</p>
+		<p>Hotel Booking</p>
+		<p>Cab Bokking</p>
+		<p>Travel Insurancei</p>
+		<p>Visa Insistance</p>
+		<p>Tour Guide</p>
+	</div>
+	<hr>
+	<!-- <h2>Why Chose Us?</h2> -->
+	<div class="Choseus">
+		<p>Best Price Guarantee</p>
+		<p>24x7 Support</p>
+		<p>Secure Booking</p>
+		<p>Experienced Guides</p>
+		<p>Luxury Hotels</p>
+		<p>Instant Conformation</p>
+	</div>
+	<hr>
+	<h2>Customer Reviews</h2>
+	<pre>
+		⭐⭐⭐⭐⭐ Excellent service! - Rahul
+
+		⭐⭐⭐⭐⭐ Wonderful Experience! - Priya
+
+		⭐⭐⭐⭐⭐ Highly Recommended! - Arjun
+	</pre>
+	<hr>
+	<h2>Adventure Activities</h2>
+	<ol>
+		<li>Trekking</li>
+		<li>River Rafting</li>
+		<li>Scuba Diving</li>
+		<li>Camping</li>
+		<li>Safari</li>
+	</ol>
+	<hr>
+	<h2>Gallery</h2>
+	<img src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=612x612&w=0&k=20&c=A63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8=">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZEZBOQOe44581is9Bx7OJqAscJ9VzITxucYlDncCXcM8mzt6Uo_3CQhQV&s=10">
+	<img src="https://png.pngtree.com/thumb_back/fh260/background/20230411/pngtree-nature-forest-sun-ecology-image_2256183.jpg">
+	<hr>
+	<h2>Booking Form</h2>
+	<form>
+		<label>Name:</label><br>
+		<input type="Text" name=""><br><br>
+		<label>Email:</label><br>
+		<input type="Email" name=""><br><br>
+		<label>Phone:</label><br>
+		<input type="Number" name=""><br><br>
+		<label>Destination:</label><br>
+		<input type="Text" name=""><br><br>
+		<label>Travel Date:</label><br>
+		<input type="Date" name=""><br><br>
+		<label>Members:</label><br>
+		<input type="Number" name=""><br><br>
+		<label>Message</label><br>
+		<textarea></textarea><br>
+		<button type="Submit">Book Now</button>
+	</form>
+	<hr>
+	<h2>FAQ</h2>
+	<pre>
+		▶Can I Cancel My booking?
+		▶Is food included?
+		▶Do you provide guides?
+	</pre>
+	<hr>
+	<h2>Newsletter</h2>
+	<form>
+		<input type="Email" name="" placeholder="Enter email">
+		<button type="Submit">Subscribe</button>
+	</form>
+	<hr>
+	<h2>Google Map</h2>
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.86358518738!2d77.60548607484041!3d12.916487987393863!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae14fdf973680b%3A0xc25c0a752d9c4573!2sBTM%20Layout!5e0!3m2!1sen!2sin!4v1783078833950!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+	<hr>
+	<footer>
+	<h3>Contact Us</h3>
+	<p>
+		Explore india Travels Pvt.Ltd.<br>
+		MG Road Bengaluru<br>
+		Phone:+91 9845721963<br>
+		Emai:info@exploreindia.com<br><br>
+		<a href="">Facebook |</a>
+		<a href="">Instagram |</a>
+		<a href="">linkedIn |</a>
+		<a href="">YouTube |</a><br><br>
+		©2026 Explore india Travels.All Rights Reserved.
+	</p>
+	</footer>
+
+</body>
+</html>
